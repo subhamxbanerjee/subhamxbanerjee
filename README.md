@@ -1,8 +1,6 @@
 <div align="center">
 
-# Hi, I’m Subham Banerjee 👋
-
-### Backend & AI Engineer
+<img src="./banner.svg" width="100%" alt="Subham Banerjee, Backend and AI Engineer"/>
 
 Building secure backends, real applications and intelligent systems.<br/>
 📍 Bengaluru, India · 🎓 Final-year B.E. (CCE), KSIT
@@ -25,9 +23,9 @@ Building secure backends, real applications and intelligent systems.<br/>
 
 | Project | Domain | Stack | My Work |
 |:--|:--|:--|:--|
-| **SmartPay** | Biometric payments | Java, Spring Boot, Python, MySQL, ML | Backend, REST APIs, wallet and transaction flows, pipeline integration |
-| **CenturyPly Portal**<br/><sub>Internship</sub> | Enterprise software | React, TypeScript, Spring Boot, Spring Security, MySQL | Documents, incidents, role-based access, LAN deployment |
-| **SpeakState** | Civic tech | Startup MVP | 🥈 2nd Place, Lean Startup & MVP Bootcamp |
+| **SmartPay**<br/><sub>Major project</sub> | Biometric payments | Java, Spring Boot, Python, MySQL, ML | • Backend and REST APIs<br/>• Wallet and transaction flows<br/>• MySQL integration<br/>• Python to Java pipeline integration |
+| **CenturyPly Portal**<br/><sub>Internship</sub> | Enterprise software | React, TypeScript, Spring Boot, Spring Security, MySQL | • Document upload, search, preview<br/>• Incident assignment and tracking<br/>• Role-based access<br/>• Windows LAN deployment |
+| **SpeakState**<br/><sub>Startup MVP</sub> | Civic tech | Product and MVP development | • Citizen grievance reporting<br/>• Representative accountability<br/>• Community participation<br/>• 🥈 2nd Place, MVP Bootcamp |
 
 ### 🛠️ Tech Stack
 
@@ -40,15 +38,58 @@ Building secure backends, real applications and intelligent systems.<br/>
 | **AI / ML** | <img src="https://skillicons.dev/icons?i=opencv" height="32" alt="OpenCV"/> + ML, Computer Vision, RAG, LLM Apps |
 | **DevOps** | <img src="https://skillicons.dev/icons?i=git,github,docker,jenkins" height="32" alt="Git, GitHub, Docker, Jenkins"/> |
 
-### 📈 Activity
+---
 
-<div align="center">
+### 🔍 Project Deep Dive
 
-<img height="150" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=subhamxbanerjee&show_icons=true&hide_border=true&theme=github_dark"/>
-<img height="150" alt="Contribution streak" src="https://streak-stats.demolab.com?user=subhamxbanerjee&hide_border=true&theme=github-dark-blue"/>
+<details open>
+<summary><b>01 · SmartPay: Palm-Vein Biometric Payments</b></summary>
 
-**Current quest:** `Backend Services` ──► `LLM Apps & RAG` ──► `AI Engineering`
+> Contactless payments authenticated by palm-vein recognition, without cards, PINs or phone-based authentication.
 
-<sub><i>“Ship it, secure it, then make it smarter.”</i></sub>
+`Java` `Spring Boot` `Python` `MySQL` `REST APIs` `Machine Learning` `Biometrics`
 
-</div>
+| Area | My Contribution |
+|:--|:--|
+| **Architecture** | Contributed to overall system architecture and backend design |
+| **Backend** | Developed backend components in Java and Spring Boot |
+| **APIs** | Designed and implemented REST APIs for verification, authentication and transactions |
+| **Payments** | Worked on wallet management and transaction workflows |
+| **Data** | Configured and integrated MySQL for users, templates, wallets and transactions |
+| **Integration** | Contributed to connecting the Python biometric pipeline to the Java backend |
+| **Security** | Worked on secure template handling and system-level integration |
+
+🏆 **First Prize, CCE Department Project Recognition 2026** · 📄 **Published research** · ⚖️ **Patent applied**
+
+</details>
+
+<details open>
+<summary><b>02 · CenturyPly: Document & Incident Management Portal</b></summary>
+
+> Enterprise software built during my Software Engineer internship at Century Plyboards Pvt Ltd.
+
+`React` `TypeScript` `Java` `Spring Boot` `Spring Security` `MySQL` `REST APIs`
+
+| Module | Capabilities |
+|:--|:--|
+| **Documents** | Upload, search, preview and download |
+| **Security** | Authentication and role-based access control |
+| **Incidents** | Reporting, assignment and status management |
+| **Administration** | Admin and employee management |
+| **Backend** | API development and database integration |
+| **Deployment** | Windows LAN deployment and application configuration |
+
+</details>
+
+<details open>
+<summary><b>03 · SpeakState: Civic Tech Platform</b></summary>
+
+> A civic-tech startup MVP for grievance reporting, public representative accountability and community participation.
+
+| Focus | Highlight |
+|:--|:--|
+| **Product** | Product development around civic engagement |
+| **Mindset** | Problem-solving and entrepreneurship |
+| **Recognition** | 🥈 Second Place, Entrepreneurship Lean Startup & MVP Bootcamp |
+
+</details>
