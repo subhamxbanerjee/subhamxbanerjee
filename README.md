@@ -7,7 +7,7 @@
 
 <a href="YOUR_LINKEDIN_URL"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/linkedin/linkedin-original.svg" height="28" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
 <a href="mailto:YOUR_EMAIL"><img src="https://cdn.simpleicons.org/gmail/EA4335" height="28" alt="Gmail"/></a>&nbsp;&nbsp;&nbsp;
-<a href="YOUR_X_URL"><img src="https://cdn.simpleicons.org/x/808080" height="28" alt="X"/></a>
+<a href="https://x.com/Subham9701"><img src="https://cdn.simpleicons.org/x/808080" height="28" alt="X"/></a>
 
 </div>
 
