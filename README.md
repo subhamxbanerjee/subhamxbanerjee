@@ -17,7 +17,7 @@ Building secure backends, real applications and intelligent systems.<br/>
 
 - 🎯 **Top 15 in India**, Computer Vision Hackathon at RVCE
 - 🏆 **First Prize**, CCE Department Project Recognition 2026 (SmartPay)
-- 📄 **[Published research](YOUR_PAPER_URL)** (IRJMETS, 2026) · ⚖️ **Patent applied**, SmartPay
+- 📄 **[Published research](https://www.irjmets.com/upload_newfiles/irjmets80500151291/paper_file/irjmets80500151291.pdf)** (IRJMETS, 2026) · ⚖️ **Patent applied**, SmartPay
 
 ### 🚀 Featured Projects
 
