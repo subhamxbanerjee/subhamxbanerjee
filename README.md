@@ -2,7 +2,7 @@
 
 <img src="./banner.svg" width="100%" alt="Subham Banerjee, Backend and AI Engineer"/>
 
-Building secure backends, real applications and intelligent systems.<br/>
+- Turning ideas into reliable software and intelligent systems..<br/>
 📍 Bengaluru, India · 🎓 Final-year B.E. (CCE), KSIT
 
 <a href="YOUR_LINKEDIN_URL"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/linkedin/linkedin-original.svg" height="28" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
